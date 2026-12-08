@@ -1,12 +1,24 @@
 {
   "recentFiles": [
     {
-      "basename": "Home",
-      "path": "Home.md"
+      "basename": "How Social Engineering Manipulates People",
+      "path": "1. Defeat Social Engineering/How Social Engineering Manipulates People.md"
+    },
+    {
+      "basename": "_Git commands to make live",
+      "path": "_Git commands to make live.md"
+    },
+    {
+      "basename": "Top Attack Vector → Social Engineering",
+      "path": "1. Defeat Social Engineering/Top Attack Vector → Social Engineering.md"
     },
     {
       "basename": "Build Fraud-Resistant Business Processes and Culture",
       "path": "1. Defeat Social Engineering/Build Fraud-Resistant Business Processes and Culture.md"
+    },
+    {
+      "basename": "Home",
+      "path": "Home.md"
     },
     {
       "basename": "Practical Exercise and Quiz",
@@ -157,16 +169,8 @@
       "path": "2. Protect Accounts and Access/Use Strong Passwords and Management.md"
     },
     {
-      "basename": "How Social Engineering Manipulates People",
-      "path": "1. Defeat Social Engineering/How Social Engineering Manipulates People.md"
-    },
-    {
       "basename": "Recognize Attacks Across Different Channels",
       "path": "1. Defeat Social Engineering/Recognize Attacks Across Different Channels.md"
-    },
-    {
-      "basename": "Top Attack Vector → Social Engineering",
-      "path": "1. Defeat Social Engineering/Top Attack Vector → Social Engineering.md"
     },
     {
       "basename": "Verify High-Risk Requests Through a Separate Channel",
@@ -195,10 +199,6 @@
     {
       "basename": "index",
       "path": "5. Report Fast and Respond Correctly/index.md"
-    },
-    {
-      "basename": "_Git commands to make live",
-      "path": "_Git commands to make live.md"
     }
   ],
   "omittedPaths": [],

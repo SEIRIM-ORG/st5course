@@ -100,7 +100,7 @@ Attackers exploit the human preference for the easiest path, especially when sec
 
 Example: A fake “one-click password reset” link instead of manually going to the official site.
 
-#### Takeaways
+#### Quick Takeaways
 
 
 - The core weakness is not stupidity. It is speed plus emotion. Social engineering works when the attacker gets the victim to react before verifying.

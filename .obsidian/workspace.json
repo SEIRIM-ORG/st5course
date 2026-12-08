@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "1. Defeat Social Engineering/How Social Engineering Manipulates People.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "How Social Engineering Manipulates People"
             }
           }
         ],
@@ -225,9 +225,11 @@
   },
   "active": "7cb8c1e231a112ad",
   "lastOpenFiles": [
+    "_Git commands to make live.md",
+    "1. Defeat Social Engineering/Top Attack Vector → Social Engineering.md",
     "1. Defeat Social Engineering/Build Fraud-Resistant Business Processes and Culture.md",
-    "1. Defeat Social Engineering/Practical Exercise and Quiz.md",
     "Home.md",
+    "1. Defeat Social Engineering/Practical Exercise and Quiz.md",
     "Woman-with-tablet-next-to-plant.jpg",
     "_Start Here.md",
     "Further Study/Tools for Cybersecurity.md",
@@ -259,8 +261,6 @@
     "4. Keep Devices, Software, and Workflows Secure/Recognize and Report Unusual Device Behavior.md",
     "4. Keep Devices, Software, and Workflows Secure/Protect Devices In and Outside the Office.md",
     "4. Keep Devices, Software, and Workflows Secure/Use Only Approved Devices and Software.md",
-    "4. Keep Devices, Software, and Workflows Secure/Install Updates and Restart Promptly.md",
-    "3. Handle Data Safely/Establish Data Governance and Mitigate Risk.md",
     "Further Study",
     "static/favicon.ico",
     "static",
