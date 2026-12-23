@@ -12,11 +12,13 @@ The most common type of social engineering attacks is phishing, let’s clarify 
 
 Phishing is an attempt to steal personal information or break into online accounts using deceptive emails, messages, ads, or sites that look similar to sites you already use. The first phishing attack we are going to talk about is a phishing email.
 
+
 <iframe width="100%" height="315" style="width:100%; aspect-ratio:16/9; height:auto; border:0; display:block;" src="https://www.youtube.com/embed/T6cqXJDAx0I" title="Types of social engineering attacks" allowfullscreen></iframe>
+
 
 ## Phishing Emails
 
-At least once you have received a strange email from a bank or insurance company with a request to send them your address, personal identification number or a phone number, because due to some systems updating clients’ personal information should be checked manually. Sounds ridiculous, right? 
+At least once you have received a strange and suspicious email from a bank or insurance company with a request to send them your address, personal identification number or a phone number, because due to some systems updating clients’ personal information should be checked manually. Sounds ridiculous, right? 
 
 Attackers usually send emails that appear to be from legitimate sources, using urgent language and directing recipients to fake websites where their personal information can be harvested or asking to verify personal information via email. 
 
