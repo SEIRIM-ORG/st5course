@@ -4,7 +4,7 @@ order: "50"
 ---
 Backups and redundancies help an organization recover and continue operating after disruption. In this lesson we cover recovery priorities, acceptable data loss and downtime, and the importance of tested restores.
 
-> **Lesson video:** The training coordinator will provide the video when it is available.
+<iframe width="100%" height="315" style="width:100%; aspect-ratio:16/9; height:auto; border:0; display:block;" src="https://www.youtube.com/embed/vT3Hyn1ix1k?si=4GNz6V3ptUuDriVe" title="Take the Correct First Actions" allowfullscreen></iframe>
 
 ## Goal
 
